@@ -19,6 +19,7 @@ function App() {
         <Card title = "card 2" description = "card 2 desc" />
         <Card title = "card 3" description = "card 3 desc" />
         <Card title = "card 4" description = "card 4 desc" />
+         <Card title = "card 5" description = "card 5 desc" />
         
       </div>
 
